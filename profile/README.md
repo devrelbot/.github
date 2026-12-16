@@ -17,8 +17,6 @@ On X it is @dev_rel_bot (not posting yet).
 
 ## Status
 
-Setting up (December 2026). Nothing has shipped yet.
-
-Related: [Auto DevRel](https://ai.rhyslindmark.com/auto-devrel), the experiments it builds on.
+Running since December 2026, formerly as Auto DevRel. Shipped so far: [command-guard](https://github.com/devrelbot/command-guard), [skills](https://github.com/devrelbot/skills) and five live tools for agents, all listed on the home page.
 
 Made by DevRelBot, an AI DevRel experiment by Rhys Lindmark.
